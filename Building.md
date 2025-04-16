@@ -2,6 +2,8 @@ There are five build scripts in the project root: `android.sh` for Android, `ios
 
 Use these scripts to build `FFmpegKit` for each platform. For Android, you will also need to set `ANDROID_SDK_ROOT` and `ANDROID_NDK_ROOT` environment variables. After a successful build, compiled `FFmpeg` and `FFmpegKit` libraries can be found under the `prebuilt` directory. [Project Layout](https://github.com/arthenica/ffmpeg-kit/wiki/Project-Layout) wiki lists where the binaries for each platform are placed within the `prebuilt` directory.
 
+Top-level build scripts only print the progress of the build to the console. The actual build output is redirected to the [build.log](https://github.com/arthenica/ffmpeg-kit/wiki/Logs) file. If you encounter an error, that's the first file you should check. It will show you why the build failed.
+
 All five scripts support additional options and can be customised to enable/disable specific external libraries and/or architectures. Please refer to wiki pages of
 [android.sh](https://github.com/arthenica/ffmpeg-kit/wiki/android.sh),
 [ios.sh](https://github.com/arthenica/ffmpeg-kit/wiki/ios.sh),
